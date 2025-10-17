@@ -20,7 +20,9 @@
 
 # 1️⃣  Assignment 1 – Data aggregation
 pip install pandas
+
 python customer_analysis.py customer_shopping_data.csv
 
 # 2️⃣  Assignment 2 – Producer–Consumer with built-in unit test
 python producer_consumer.py
+
